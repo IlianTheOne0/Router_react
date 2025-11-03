@@ -1,0 +1,19 @@
+.countries-container
+{
+	min-width: 80vw;
+	
+	margin: 20px auto;
+	padding: 20px;
+}
+
+.countries-container .countries-list
+{
+	margin: 0 auto;
+	padding: 0;
+
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+	justify-items: center;
+	align-items: center;
+	gap: 16px;
+}

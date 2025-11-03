@@ -1,0 +1,12 @@
+.home-container
+{
+	min-width: 80vw;
+
+	margin: 20px auto;
+	padding: 20px;
+}
+
+.home-container .countries-list
+{
+	margin-top: 75px;
+}

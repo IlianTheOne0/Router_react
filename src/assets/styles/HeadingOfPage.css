@@ -1,0 +1,35 @@
+.heading_of_page-section
+{
+	padding: 0 20px;
+}
+
+.heading_of_page-section h1
+{
+	text-align: center;
+
+	margin-bottom: 30px;
+}
+
+.heading_of_page-section .description h2
+{
+	text-align: center;
+
+	margin-bottom: 50px;
+}
+
+.heading_of_page-section .description p
+{
+	text-align: center;
+
+	font-size: 18px;
+}
+
+.heading_of_page-section .description p:not(:last-child)
+{
+	margin-top: 10px;
+}
+
+.heading_of_page-section .description p:last-child
+{
+	margin-top: -5px;
+}

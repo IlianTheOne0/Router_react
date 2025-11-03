@@ -1,0 +1,43 @@
+.NotFound-container
+{
+	width: 650px;
+
+	margin: 200px auto 0;
+	text-align: center;
+}
+
+.NotFound-container h2
+{
+	font-size: 48px;
+	color: #ffffff;
+	
+	margin-bottom: 18px;
+}
+
+.NotFound-container p
+{
+	font-size: 32px;
+	color: #dddddd;
+}
+
+.NotFound-container button
+{
+	margin-top: 30px;
+	padding: 10px 20px;
+
+	color: #ffffff;
+	background-color: #444444;
+	
+	font-size: 24px;
+
+	border: none;
+	border-radius: 5px;
+
+	cursor: pointer;
+}
+
+.NotFound-container button:hover
+{
+	background-color: #555555;
+	transition: background-color 0.1s ease-in-out;
+}

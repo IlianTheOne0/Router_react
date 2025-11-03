@@ -1,0 +1,38 @@
+.profile-food_section
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    margin-top: 20px;
+}
+
+.profile-food_section h3
+{
+	text-align: center;
+
+	margin-bottom: 30px;
+
+	color: #ffffff;
+
+	font-size: 32px;
+}
+
+.profile-food_section .food-list
+{
+	width: 80%;
+
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 25px;
+}
+
+.profile-food_section .no-food-data
+{
+	font-size: 18px;
+
+	text-align: center;
+
+	color: #ccc;
+}

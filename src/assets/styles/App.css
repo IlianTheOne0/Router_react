@@ -1,0 +1,20 @@
+body
+{
+	width: 100vw;
+
+	margin: 0;
+
+	background-color: #3b3b3b;
+
+    overflow-x: hidden;
+}
+
+.App
+{
+	width: 100vw;
+
+	margin: 0;
+
+	color: #ffffff;
+	font-family: Arial, Helvetica, sans-serif;
+}

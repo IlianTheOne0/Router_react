@@ -1,0 +1,70 @@
+.country_item
+{
+	width: 400px;
+	
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	
+	margin: 8px;
+	padding: 16px;
+	
+	border: 1px solid #ccc;
+	border-radius: 8px;
+	
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.country_item img
+{
+	width: 100px;
+	height: 60px;
+	
+	margin-bottom: 12px;
+	
+	border-radius: 4px;
+	
+	object-fit: cover;
+}
+
+.country_item h4
+{
+	margin: 8px 0;
+	font-size: 16px;
+	text-align: center;
+}
+
+.country_item p
+{
+	font-size: 14px;
+	color: #eeeeee;
+	text-align: center;
+}
+
+.country_item button
+{
+	margin-top: 12px;
+	padding: 8px 16px;
+	
+	background-color: #007BFF;
+	color: #ffffff;
+	
+	font-size: 14px;
+	
+	border: none;
+	border-radius: 4px;
+	
+	cursor: pointer;
+}
+
+.country_item button:hover
+{
+	background-color: #0056b3;
+	transition: background-color 0.15s ease-in-out;
+}
+
+.country_item button a
+{
+	color: #ffffff;
+	text-decoration: none;
+}
